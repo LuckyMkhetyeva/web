@@ -1,6 +1,8 @@
 import Header from "@/components/header";
 import Footer from "@/components/footer";
 import { GraduationCap, Users, BookOpen, Trophy, Music, Code, Sprout, Palette } from "lucide-react";
+import seniorImagePath from "@assets/senior_1755770227972.jpg";
+import primaryImagePath from "@assets/primary_1755770227975.jpg";
 
 export default function Curriculum() {
   const academicPrograms = [
@@ -9,28 +11,32 @@ export default function Curriculum() {
       subtitle: "Foundation Years",
       description: "Building strong foundations through play-based learning and holistic development approaches.",
       ages: "Ages 3-6",
-      icon: Users
+      icon: Users,
+      image: null
     },
     {
       title: "Primary School", 
       subtitle: "Elementary Education",
       description: "Comprehensive curriculum focusing on literacy, numeracy, and creative expression.",
       ages: "Ages 7-13",
-      icon: BookOpen
+      icon: BookOpen,
+      image: primaryImagePath
     },
     {
       title: "Lower Secondary School",
       subtitle: "Intermediate Phase",
       description: "Preparing students for advanced learning with specialized subject introduction.",
       ages: "Ages 14-16", 
-      icon: GraduationCap
+      icon: GraduationCap,
+      image: null
     },
     {
       title: "Senior School",
       subtitle: "Matric Level",
       description: "Advanced curriculum preparing students for tertiary education and careers.",
       ages: "Ages 17-18",
-      icon: Trophy
+      icon: Trophy,
+      image: seniorImagePath
     }
   ];
 
@@ -87,16 +93,32 @@ export default function Curriculum() {
             {academicPrograms.map((program, index) => (
               <div 
                 key={index} 
-                className="bg-gray-50 rounded-xl p-6 hover:shadow-lg transition-shadow"
+                className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow"
                 data-testid={`academic-program-${program.title.toLowerCase().replace(/\s+/g, '-')}`}
               >
-                <div className="w-16 h-16 bg-golden-yellow rounded-full flex items-center justify-center mb-4">
-                  <program.icon className="h-8 w-8 text-rich-brown" />
+                {program.image ? (
+                  <div className="h-48 bg-cover bg-center" style={{ backgroundImage: `url(${program.image})` }}>
+                    <div className="h-full bg-gradient-to-t from-black/60 to-transparent flex items-end">
+                      <div className="p-4 text-white">
+                        <div className="w-12 h-12 bg-golden-yellow rounded-full flex items-center justify-center mb-2">
+                          <program.icon className="h-6 w-6 text-rich-brown" />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ) : (
+                  <div className="h-48 bg-gradient-to-br from-deep-blue to-blue-700 flex items-center justify-center">
+                    <div className="w-16 h-16 bg-golden-yellow rounded-full flex items-center justify-center">
+                      <program.icon className="h-8 w-8 text-rich-brown" />
+                    </div>
+                  </div>
+                )}
+                <div className="p-6">
+                  <h3 className="font-heading font-semibold text-xl text-charcoal mb-2">{program.title}</h3>
+                  <p className="text-deep-blue font-medium mb-3">{program.subtitle}</p>
+                  <p className="text-sm text-golden-yellow font-semibold mb-3">{program.ages}</p>
+                  <p className="text-gray-600 text-sm leading-relaxed">{program.description}</p>
                 </div>
-                <h3 className="font-heading font-semibold text-xl text-charcoal mb-2">{program.title}</h3>
-                <p className="text-deep-blue font-medium mb-3">{program.subtitle}</p>
-                <p className="text-sm text-golden-yellow font-semibold mb-3">{program.ages}</p>
-                <p className="text-gray-600 text-sm leading-relaxed">{program.description}</p>
               </div>
             ))}
           </div>
