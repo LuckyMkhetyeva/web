@@ -1,36 +1,30 @@
-import { HandHeart, School, Network, BookOpen, Code, Laptop } from "lucide-react";
+import partnerLogosPath from "@assets/image_1755769362363.png";
 
 export default function PartnersSection() {
   const partners = [
     {
       name: "UYesu Unathi Projects",
-      url: "https://www.facebook.com/groups/1596471427302190/",
-      icon: HandHeart
+      url: "https://www.facebook.com/groups/1596471427302190/"
     },
     {
       name: "Swiss School System",
-      url: "https://school-sys.org/en/",
-      icon: School
+      url: "https://school-sys.org/en/"
     },
     {
       name: "New City Networks",
-      url: "https://www.newcitynetworks.org/",
-      icon: Network
+      url: "https://www.newcitynetworks.org/"
     },
     {
       name: "Siyafunda Education Foundation",
-      url: "https://www.linkedin.com/company/siyafunda-education-foundation/?originalSubdomain=za",
-      icon: BookOpen
+      url: "https://www.linkedin.com/company/siyafunda-education-foundation/?originalSubdomain=za"
     },
     {
       name: "CoderLevelUp",
-      url: "https://coderlevelup.org/",
-      icon: Code
+      url: "https://coderlevelup.org/"
     },
     {
       name: "Mercer on Mission Computer Science",
-      url: "https://mom.mercer.edu/south-africa-computer-science/",
-      icon: Laptop
+      url: "https://mom.mercer.edu/south-africa-computer-science/"
     }
   ];
 
@@ -45,21 +39,15 @@ export default function PartnersSection() {
           </p>
         </div>
         
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-center">
-          {partners.map((partner, index) => (
-            <div 
-              key={index} 
-              className="partner-logo flex items-center justify-center p-4 bg-white rounded-lg shadow-sm"
-              data-testid={`partner-${partner.name.toLowerCase().replace(/\s+/g, '-')}`}
-            >
-              <a href={partner.url} target="_blank" rel="noopener noreferrer" className="block">
-                <div className="text-center">
-                  <partner.icon className="h-10 w-10 text-deep-blue mb-2 mx-auto" />
-                  <p className="text-sm font-medium text-gray-700">{partner.name}</p>
-                </div>
-              </a>
-            </div>
-          ))}
+        <div className="flex justify-center">
+          <div className="bg-white rounded-xl shadow-lg p-8 max-w-5xl w-full">
+            <img 
+              src={partnerLogosPath} 
+              alt="Our Partners: UYesu Unathi Projects, Swiss School System, New City Networks, Siyafunda, CoderLevelUp, Mercer on Mission" 
+              className="w-full h-auto"
+              data-testid="partner-logos"
+            />
+          </div>
         </div>
       </div>
     </section>
