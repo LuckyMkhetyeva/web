@@ -100,20 +100,10 @@ export default function Curriculum() {
               >
                 {program.image ? (
                   <div className="h-48 bg-cover bg-center" style={{ backgroundImage: `url(${program.image})` }}>
-                    <div className="h-full bg-gradient-to-t from-black/60 to-transparent flex items-end">
-                      <div className="p-4 text-white">
-                        <div className="w-12 h-12 bg-golden-yellow rounded-full flex items-center justify-center mb-2">
-                          <program.icon className="h-6 w-6 text-rich-brown" />
-                        </div>
-                      </div>
-                    </div>
+                    <div className="h-full bg-gradient-to-t from-black/60 to-transparent"></div>
                   </div>
                 ) : (
-                  <div className="h-48 bg-gradient-to-br from-deep-blue to-blue-700 flex items-center justify-center">
-                    <div className="w-16 h-16 bg-golden-yellow rounded-full flex items-center justify-center">
-                      <program.icon className="h-8 w-8 text-rich-brown" />
-                    </div>
-                  </div>
+                  <div className="h-48 bg-gradient-to-br from-deep-blue to-blue-700"></div>
                 )}
                 <div className="p-6">
                   <h3 className="font-heading font-semibold text-xl text-charcoal mb-2">{program.title}</h3>
