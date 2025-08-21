@@ -1,4 +1,5 @@
 import { Crown, GraduationCap, Music, Home, Heart } from "lucide-react";
+import storyImagePath from "@assets/IMG_9579_1755769201182.jpg";
 
 export default function AboutSection() {
   const learnPoints = [
@@ -40,8 +41,8 @@ export default function AboutSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div>
             <img 
-              src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-              alt="Students engaged in learning at Nguzo Saba Institute" 
+              src={storyImagePath} 
+              alt="Students engaged in music activities at Nguzo Saba Institute" 
               className="rounded-xl shadow-lg w-full h-auto"
               data-testid="about-image"
             />
