@@ -1,13 +1,18 @@
 import { TreePine } from "lucide-react";
+import { Link, useLocation } from "wouter";
 import logoPath from "@assets/logo_1755766760100.png";
 
 export default function Footer() {
+  const [location] = useLocation();
+  
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
   };
+
+  const isHomePage = location === '/';
 
   return (
     <footer className="bg-charcoal text-white py-12" data-testid="footer">
@@ -36,50 +41,57 @@ export default function Footer() {
             <h4 className="font-semibold text-lg mb-4">Quick Links</h4>
             <ul className="space-y-2">
               <li>
-                <button 
-                  onClick={() => scrollToSection('home')} 
-                  className="text-gray-400 hover:text-golden-yellow transition-colors"
-                  data-testid="footer-link-home"
-                >
-                  Home
-                </button>
+                <Link href="/">
+                  <span className="text-gray-400 hover:text-golden-yellow transition-colors cursor-pointer" data-testid="footer-link-home">
+                    Home
+                  </span>
+                </Link>
               </li>
               <li>
-                <button 
-                  onClick={() => scrollToSection('about')} 
-                  className="text-gray-400 hover:text-golden-yellow transition-colors"
-                  data-testid="footer-link-about"
-                >
-                  Our Story
-                </button>
+                <Link href="/curriculum">
+                  <span className="text-gray-400 hover:text-golden-yellow transition-colors cursor-pointer" data-testid="footer-link-curriculum">
+                    Curriculum
+                  </span>
+                </Link>
               </li>
               <li>
-                <button 
-                  onClick={() => scrollToSection('programs')} 
-                  className="text-gray-400 hover:text-golden-yellow transition-colors"
-                  data-testid="footer-link-programs"
-                >
-                  Programs
-                </button>
+                <Link href="/admissions">
+                  <span className="text-gray-400 hover:text-golden-yellow transition-colors cursor-pointer" data-testid="footer-link-admissions">
+                    Admissions
+                  </span>
+                </Link>
               </li>
-              <li>
-                <button 
-                  onClick={() => scrollToSection('partners')} 
-                  className="text-gray-400 hover:text-golden-yellow transition-colors"
-                  data-testid="footer-link-partners"
-                >
-                  Partners
-                </button>
-              </li>
-              <li>
-                <button 
-                  onClick={() => scrollToSection('contact')} 
-                  className="text-gray-400 hover:text-golden-yellow transition-colors"
-                  data-testid="footer-link-contact"
-                >
-                  Contact
-                </button>
-              </li>
+              {isHomePage && (
+                <>
+                  <li>
+                    <button 
+                      onClick={() => scrollToSection('about')} 
+                      className="text-gray-400 hover:text-golden-yellow transition-colors"
+                      data-testid="footer-link-about"
+                    >
+                      Our Story
+                    </button>
+                  </li>
+                  <li>
+                    <button 
+                      onClick={() => scrollToSection('partners')} 
+                      className="text-gray-400 hover:text-golden-yellow transition-colors"
+                      data-testid="footer-link-partners"
+                    >
+                      Partners
+                    </button>
+                  </li>
+                  <li>
+                    <button 
+                      onClick={() => scrollToSection('contact')} 
+                      className="text-gray-400 hover:text-golden-yellow transition-colors"
+                      data-testid="footer-link-contact"
+                    >
+                      Contact
+                    </button>
+                  </li>
+                </>
+              )}
             </ul>
           </div>
           
