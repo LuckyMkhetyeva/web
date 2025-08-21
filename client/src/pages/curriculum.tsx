@@ -7,6 +7,7 @@ import lowerSecondaryImagePath from "@assets/image_1755770316538.png";
 import earlyYearsImagePath from "@assets/image_1755770365553.png";
 import musicSchoolImagePath from "@assets/image_1755770578156.png";
 import codingRoboticsImagePath from "@assets/image_1755770610922.png";
+import agricultureEntrepreneurImagePath from "@assets/image_1755770786094.png";
 
 export default function Curriculum() {
   const academicPrograms = [
@@ -61,7 +62,7 @@ export default function Curriculum() {
       title: "Agriculture and Entrepreneurship",
       description: "Sustainable farming techniques combined with business skills for community development.",
       icon: Sprout,
-      image: null
+      image: agricultureEntrepreneurImagePath
     },
     {
       title: "Visual Arts",
