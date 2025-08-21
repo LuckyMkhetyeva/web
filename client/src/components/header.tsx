@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Menu, X, TreePine } from "lucide-react";
-import logoPath from "@assets/logo_1755766431627.png";
+import logoPath from "@assets/logo_1755766760100.png";
 
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);

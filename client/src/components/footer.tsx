@@ -1,5 +1,5 @@
 import { TreePine } from "lucide-react";
-import logoPath from "@assets/logo_1755766431627.png";
+import logoPath from "@assets/logo_1755766760100.png";
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
