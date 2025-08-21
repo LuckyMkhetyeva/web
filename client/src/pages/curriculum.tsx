@@ -4,6 +4,7 @@ import { GraduationCap, Users, BookOpen, Trophy, Music, Code, Sprout, Palette } 
 import seniorImagePath from "@assets/senior_1755770227972.jpg";
 import primaryImagePath from "@assets/primary_1755770227975.jpg";
 import lowerSecondaryImagePath from "@assets/image_1755770316538.png";
+import earlyYearsImagePath from "@assets/image_1755770365553.png";
 
 export default function Curriculum() {
   const academicPrograms = [
@@ -13,7 +14,7 @@ export default function Curriculum() {
       description: "Building strong foundations through play-based learning and holistic development approaches.",
       ages: "Ages 3-6",
       icon: Users,
-      image: null
+      image: earlyYearsImagePath
     },
     {
       title: "Primary School", 
