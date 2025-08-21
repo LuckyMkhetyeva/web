@@ -8,6 +8,7 @@ import earlyYearsImagePath from "@assets/image_1755770365553.png";
 import musicSchoolImagePath from "@assets/image_1755770578156.png";
 import codingRoboticsImagePath from "@assets/image_1755770610922.png";
 import agricultureEntrepreneurImagePath from "@assets/image_1755770786094.png";
+import visualArtsImagePath from "@assets/image_1755770914949.png";
 
 export default function Curriculum() {
   const academicPrograms = [
@@ -68,7 +69,7 @@ export default function Curriculum() {
       title: "Visual Arts",
       description: "Creative expression through painting, sculpture, digital art, and traditional African arts.",
       icon: Palette,
-      image: null
+      image: visualArtsImagePath
     }
   ];
 
