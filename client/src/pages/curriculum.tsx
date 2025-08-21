@@ -5,6 +5,7 @@ import seniorImagePath from "@assets/senior_1755770227972.jpg";
 import primaryImagePath from "@assets/primary_1755770227975.jpg";
 import lowerSecondaryImagePath from "@assets/image_1755770316538.png";
 import earlyYearsImagePath from "@assets/image_1755770365553.png";
+import musicSchoolImagePath from "@assets/image_1755770578156.png";
 
 export default function Curriculum() {
   const academicPrograms = [
@@ -46,22 +47,26 @@ export default function Curriculum() {
     {
       title: "Music School",
       description: "Learn various instruments, music theory, and performance skills in our fully equipped music studio.",
-      icon: Music
+      icon: Music,
+      image: musicSchoolImagePath
     },
     {
       title: "Coding and Robotics", 
       description: "Hands-on programming and robotics education preparing students for the digital future.",
-      icon: Code
+      icon: Code,
+      image: null
     },
     {
       title: "Agriculture and Entrepreneurship",
       description: "Sustainable farming techniques combined with business skills for community development.",
-      icon: Sprout
+      icon: Sprout,
+      image: null
     },
     {
       title: "Visual Arts",
       description: "Creative expression through painting, sculpture, digital art, and traditional African arts.",
-      icon: Palette
+      icon: Palette,
+      image: null
     }
   ];
 
@@ -132,14 +137,24 @@ export default function Curriculum() {
             {creativePrograms.map((program, index) => (
               <div 
                 key={index} 
-                className="bg-white rounded-xl p-6 hover:shadow-lg transition-shadow"
+                className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow"
                 data-testid={`creative-program-${program.title.toLowerCase().replace(/\s+/g, '-')}`}
               >
-                <div className="w-16 h-16 bg-deep-blue rounded-full flex items-center justify-center mb-4">
-                  <program.icon className="h-8 w-8 text-golden-yellow" />
+                {program.image ? (
+                  <div className="h-48 bg-cover bg-center" style={{ backgroundImage: `url(${program.image})` }}>
+                    <div className="h-full bg-gradient-to-t from-black/60 to-transparent"></div>
+                  </div>
+                ) : (
+                  <div className="h-48 bg-gradient-to-br from-deep-blue to-blue-700 flex items-center justify-center">
+                    <div className="w-16 h-16 bg-golden-yellow rounded-full flex items-center justify-center">
+                      <program.icon className="h-8 w-8 text-rich-brown" />
+                    </div>
+                  </div>
+                )}
+                <div className="p-6">
+                  <h3 className="font-heading font-semibold text-xl text-charcoal mb-4">{program.title}</h3>
+                  <p className="text-gray-600 text-sm leading-relaxed">{program.description}</p>
                 </div>
-                <h3 className="font-heading font-semibold text-xl text-charcoal mb-4">{program.title}</h3>
-                <p className="text-gray-600 text-sm leading-relaxed">{program.description}</p>
               </div>
             ))}
           </div>
