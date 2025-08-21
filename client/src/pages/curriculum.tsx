@@ -6,6 +6,7 @@ import primaryImagePath from "@assets/primary_1755770227975.jpg";
 import lowerSecondaryImagePath from "@assets/image_1755770316538.png";
 import earlyYearsImagePath from "@assets/image_1755770365553.png";
 import musicSchoolImagePath from "@assets/image_1755770578156.png";
+import codingRoboticsImagePath from "@assets/image_1755770610922.png";
 
 export default function Curriculum() {
   const academicPrograms = [
@@ -54,7 +55,7 @@ export default function Curriculum() {
       title: "Coding and Robotics", 
       description: "Hands-on programming and robotics education preparing students for the digital future.",
       icon: Code,
-      image: null
+      image: codingRoboticsImagePath
     },
     {
       title: "Agriculture and Entrepreneurship",
