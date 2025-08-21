@@ -3,6 +3,7 @@ import Footer from "@/components/footer";
 import { GraduationCap, Users, BookOpen, Trophy, Music, Code, Sprout, Palette } from "lucide-react";
 import seniorImagePath from "@assets/senior_1755770227972.jpg";
 import primaryImagePath from "@assets/primary_1755770227975.jpg";
+import lowerSecondaryImagePath from "@assets/image_1755770316538.png";
 
 export default function Curriculum() {
   const academicPrograms = [
@@ -28,7 +29,7 @@ export default function Curriculum() {
       description: "Preparing students for advanced learning with specialized subject introduction.",
       ages: "Ages 14-16", 
       icon: GraduationCap,
-      image: null
+      image: lowerSecondaryImagePath
     },
     {
       title: "Senior School",
