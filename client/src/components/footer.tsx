@@ -1,6 +1,7 @@
 import { TreePine } from "lucide-react";
 import { Link, useLocation } from "wouter";
 import logoPath from "@assets/logo_1755766760100.png";
+import termsDocumentPath from "@assets/Terms of Use for Nguzo Saba Schools_1756107500015.pdf";
 
 export default function Footer() {
   const [location] = useLocation();
@@ -92,6 +93,17 @@ export default function Footer() {
                   </li>
                 </>
               )}
+              <li>
+                <a 
+                  href={termsDocumentPath}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-400 hover:text-golden-yellow transition-colors cursor-pointer"
+                  data-testid="footer-link-terms"
+                >
+                  Terms & Conditions
+                </a>
+              </li>
             </ul>
           </div>
           
